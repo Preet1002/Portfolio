@@ -85,13 +85,11 @@ Implemented a stock trading simulator using FastAPI and MySQL featuring real-tim
 
 ## 📊 GitHub Stats
 
-```md
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Preet1002&show_icons=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Preet1002&layout=compact)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Preet1002)
-```
 
 ---
 
